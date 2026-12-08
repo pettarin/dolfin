@@ -9,3 +9,11 @@ body:
     attributes:
       value: |
         This is a reserved issue template: cancel the issue you are creating, please.
+  - type: checkboxes
+    id: agreetococ
+    attributes:
+      label: Code Of Conduct
+      description: By submitting this report, you agree to follow the [Code of Conduct of dolfin](https://github.com/pettarin/dolfin?tab=coc-ov-file).
+      options:
+        - label: I agree to follow the Code of Conduct of dolfin
+          required: true
