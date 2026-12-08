@@ -1,0 +1,11 @@
+name: Reserved Issue Template
+description: This is a reserved issue template, do not use it, please.
+title: "[Reserved]: "
+labels: ["reserved"]
+projects: []
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a reserved issue template: cancel the issue you are creating, please.
